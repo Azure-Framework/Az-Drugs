@@ -1,0 +1,4 @@
+Bagging fix applied:
+- Empty bag props now use safe vanilla fallback models.
+- Bagging spawn now resolves model lists correctly before CreateObject.
+- Clean zip structure restored to /drugs for direct drag-drop into resources.

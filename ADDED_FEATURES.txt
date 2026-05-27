@@ -1,0 +1,13 @@
+Added in this patch:
+- Owner pickup for placed pots, grow lights, and bag tables.
+- Bag table Z offset fix so tables sit on the ground better.
+- Expanded strain catalog to 66 total strains (base weed, coca, and mixed weed strains).
+- Coca grow/process/bag/mix pipeline.
+- Corner selling system for AI peds with robbery chance.
+- Inventory UI additions for coke materials, cutters, weed mixing, and corner sell toggle.
+
+Notes:
+- Pot pickup blocks planted pots by default. Change Config.WorldPickup.AllowPlantedPots to true if wanted.
+- Corner selling toggle command: /cornersell
+- Pickup key default: G
+- Corner sell stop key default: H

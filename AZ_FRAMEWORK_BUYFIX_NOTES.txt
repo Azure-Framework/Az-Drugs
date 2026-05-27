@@ -1,0 +1,16 @@
+Az-Framework buy fix
+
+Cause found:
+- The drugs resource was using the Az-Framework GetPlayerMoney callback export for the shop affordability check.
+- In your server, that callback path was timing out even though the player had a valid Discord ID and active char ID.
+- Az-Framework itself stores cash in econ_user_money keyed by discordid + charid, and its add/deduct exports mutate that row.
+
+Fix applied:
+- Switched the drugs affordability check to read econ_user_money directly with oxmysql using the player's Az-Framework discordid + charid.
+- Kept the actual charge and payout using Az-Framework exports so HUD/state still updates through the framework.
+- Added Config.AzFramework.MoneyTable for the cash table name.
+- Added extra shop logs around the direct cash query.
+
+Changed files:
+- server/main.lua
+- config.lua
